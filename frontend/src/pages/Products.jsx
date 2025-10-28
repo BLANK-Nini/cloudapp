@@ -331,7 +331,7 @@ const Products = () => {
                 <Select
                   value={productForm.category}
                   onValueChange={(value) => setProductForm({ ...productForm, category: value })}
-                  required
+  
                 >
                   <SelectTrigger data-testid="product-category-select">
                     <SelectValue placeholder="Select category" />
